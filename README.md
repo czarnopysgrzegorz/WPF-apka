@@ -1,6 +1,6 @@
 #  Event Organizer (WPF)
 
-![Preview](./assets/screenshot.png)
+![Preview](./assets/screenshot.jpg)
 
 A desktop application for Windows built with C# and WPF following the MVVM architecture pattern to organize, track, and manage local events.
 
